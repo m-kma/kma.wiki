@@ -1,1 +1,1 @@
-[kmaonchy.com](https://sites.google.com/view/kmaonchy)
+(https://sites.google.com/view/kmaonchy)
