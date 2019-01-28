@@ -1,1 +1,1 @@
-[kmaonchy.com](http://kmaonchy.blogspot.co.id)
+[kmaonchy.com](http://kmaonchy.business.site)
